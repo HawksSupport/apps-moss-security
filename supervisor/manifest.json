@@ -1,13 +1,17 @@
 {
-    "name": "update.apk",
-    "size": 511771,
-    "compressedSize": 1327288,
-    "app": {
-      "name": "Moss Supervisor",
-      "package": "com.hawkstec.app_sup.demo",
-      "version": {
-        "code": 10004,
-        "name": "1.0.4"
-      }
-    }
+  "name": "update.apk",
+  "size": 511771,
+  "compressedSize": 1327288,
+  "app": {
+    "name": "Moss-Security Supervisor",
+    "package": "com.hawkstec.app_sup.demo",
+    "version": {
+      "code": 10012,
+      "name": "1.0.12"
+    },
+    "minCode": 10012
+  },
+  "apk": {
+    "url": "https://raw.githubusercontent.com/HawksSupport/apps-moss-security/master/supervisor/update.apk"
   }
+}
